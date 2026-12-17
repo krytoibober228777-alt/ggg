@@ -280,7 +280,7 @@ class $modify(DecoUI, EditorUI) {
         web::WebRequest req;
         req.header("x-goog-api-key", key);
         req.bodyJSON(body);
-        req.timeout(std::chrono::seconds(90));
+        req.timeout(asp::Duration::fromSecs(90));
 
         m_fields->busy = true;
         say("Asking Gemini... don't move the structure");
